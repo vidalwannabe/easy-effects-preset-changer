@@ -2,7 +2,11 @@
 <schemalist>
   <schema id="org.gnome.shell.extensions.easy-effects-preset-changer"
           path="/org/gnome/shell/extensions/easy-effects-preset-changer/">
-    <!-- Which options the Quick Settings menu shows. -->
+    <!-- Shows the menu in its own top bar button instead of Quick Settings. -->
+    <key name="top-bar-button" type="b">
+      <default>false</default>
+    </key>
+    <!-- Which options the menu shows. -->
     <key name="show-apps" type="b">
       <default>true</default>
     </key>
