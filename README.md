@@ -1,26 +1,25 @@
 # Easy Effects Preset Changer
 
-GNOME Shell extension (GNOME 48) that controls [Easy Effects](https://github.com/wwmm/easyeffects) from Quick Settings or the top bar.
+GNOME Shell extension (GNOME 48) that controls [Easy Effects](https://github.com/wwmm/easyeffects) 7 from Quick Settings or its own top bar button.
 
 ## Features
 
-- **Toggle** that starts and quits Easy Effects.
-- **Presets**: pick the output and input preset.
-- **Apps**: turn effects off per app, for apps playing or recording sound.
-- **Switches** for global bypass, process all outputs, process all inputs and pause when silent.
-- **Top bar button** in place of the Quick Settings toggle, if you prefer.
-- The preferences choose which lists and switches the menu shows.
+- **Toggle**: starts Easy Effects in the background or quits it.
+- **Presets**: load output and input presets, with the current one checked.
+- **Apps**: turn effects off for each app playing or recording sound.
+- **Switches**: bypass, process all outputs and inputs, pause when silent.
+- **Live updates** while the menu is open, and a top bar icon while bypass is on.
+- **Preferences**: choose where the menu shows and which options it lists.
 
-It uses the Easy Effects command line client, so it needs Easy Effects 7 installed natively.
+## Credits
 
-## Credits and license
-
-`icons/easyeffects-symbolic.svg` is the symbolic icon of Easy Effects, by Wellington Wallace and contributors, licensed under GPL-3.0-or-later. Licensed under the GPL-2.0 (see COPYING).
+`icons/easyeffects-symbolic.svg` is the symbolic icon of [Easy Effects](https://github.com/wwmm/easyeffects), by Wellington Wallace and contributors, licensed under GPL-3.0-or-later. Licensed under the GPL-2.0 (see COPYING).
 
 ## Install from source
 
 ```bash
-git clone https://github.com/vidalwannabe/easy-effects-preset-changer.git ~/.local/share/gnome-shell/extensions/easy-effects-preset-changer@vidalwannabe.github.io
+git clone https://github.com/vidalwannabe/easy-effects-preset-changer.git \
+  ~/.local/share/gnome-shell/extensions/easy-effects-preset-changer@vidalwannabe.github.io
 glib-compile-schemas ~/.local/share/gnome-shell/extensions/easy-effects-preset-changer@vidalwannabe.github.io/schemas
 ```
 
